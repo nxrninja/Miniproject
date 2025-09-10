@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Computer Tution</title>
+    <link rel="stylesheet" href="PappuGC.css">
+    <script>
+    function buyProduct(productName) {
+        alert("You clicked Buy Now for: " + productName);
+    }
+</script>
+
+
+</head>
+<body>
+     <div class="container">
+        <div class="item1">
+            <div class="LOGO">
+                    <a id="LOGO">
+                    APNA PUBG SHOP
+                    </a>
+            </div>
+            <br>
+            <nav class="topbar">
+                <a class="style" id="Home"href="PappuGC.html">HOME</a>
+                <a class="style" id="course"href="Shop.html">SHOPING</a>
+                <a class="style" id="payment"href="order.html">MY ORDER</a>
+                <a class="style" id="history"href="">SERVICES</a>
+                <a class="style" id="Contact"href="">CONTACT US</a>
+                <label for="search" style="color: aliceblue;">Search</label>
+                <input type="search" id="search" name="search" placeholder="Search">
+                <input class="sb" type="submit">
+            </nav>
+           
+        </div>
+            <div class="midd">
+                <div class="midd1">
+                    <div class="sidebar">
+                               <h2>MENU</h2>
+                                    <a href="PappuGC.html">HOME</a>
+                                    <a href="about.html">ABOUT</a>
+                                    <a href="">SERVICES</a>
+                                    <a href="">CONTACT US</a>
+                    </div>
+                </div>
+                <div class="item3">
+                    <h2 style="text-align:center;">Our Products</h2>
+                    <div class="product-grid">
+                        <div class="product-card">
+                            <img src="images/uc.jpg" alt="UC Pack">
+                            <h3>60 UC Pack</h3>
+                            <p>₹75</p>
+                            <button class="buy-btn" onclick="buyProduct('60 UC Pack')">Buy Now</button>
+                        </div>
+                        <div class="product-card">
+                            <img src="images/elite-pass.jpg" alt="Elite Pass">
+                            <h3>Elite Pass</h3>
+                            <p>₹499</p>
+                            <button class="buy-btn" onclick="buyProduct('Elite Pass')">Buy Now</button>
+                        </div>
+                        <div class="product-card">
+                            <img src="images/royale-pass.jpg" alt="Royale Pass">
+                            <h3>Royale Pass</h3>
+                            <p>₹999</p>
+                            <button class="buy-btn" onclick="buyProduct('Royale Pass')">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+        <footer class="item4">© 2025 PAPPUALI PROJECT, Inc. All rights reserved.</footer>
+
+    </div>
+   
+</body>
+</html>
